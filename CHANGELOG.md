@@ -2,6 +2,10 @@
 
 What changed for you, newest first. Releases that only touch monitoring, tooling or internals are not listed here, which is why the numbers skip: the version badge in the README reads from [version.json](version.json) and always shows what is actually running.
 
+## v1.11.0 · 2026-12-24
+
+`/setcolor` on its own opens Discord's color palette, so your rolls can take any color instead of one of seven. The names still work, and `!setcolor` also takes a code like `#a24e33`. `/help` is a single card with sections you open when you need them, the die keeps its full size on a phone, and `/feedback` takes screenshots and can get you an answer in your direct messages.
+
 ## v1.10.0 · 2026-11-26
 
 `/feedback` opens a window to send the developer a comment, a bug, an idea or a question, without leaving your server. You can call the bot by mentioning it, `@SirrDice r 1d20`, when you've forgotten the server's prefix, and `!R 1d20` works on a phone that capitalizes the first letter. A term can roll up to 100 dice, `1d20 + d4` rolls both dice, and `!r help` answers with the help. Slash commands show their descriptions in French, German and Spanish, and a reply only you can see comes in your language when the server hasn't set one.
