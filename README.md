@@ -136,4 +136,4 @@ The bot runs on Python and py-cord, on self-managed infrastructure. The Discord 
 
 SirrDice is the dice bot of SirrMizan, the name behind it and its website. The bot's source code is closed; this repository is its public face: documentation, changelog, version file, issue tracker. Everything here is kept in sync with the deployed bot.
 
-Text and documentation © Phobetore. Quote freely with a link. Artwork by [ladymagpie](https://bsky.app/profile/ladymagpie.bsky.social), all rights reserved.
+Text and documentation © Phobetore. Quote freely with a link. Logo by [ladymagpie](https://bsky.app/profile/ladymagpie.bsky.social), all rights reserved.
